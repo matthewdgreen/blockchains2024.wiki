@@ -2,6 +2,8 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 8/26/2024: Introduction 
 * Reading: NBFMG Chapter 0
+* [Lecture slides](https://github.com/matthewdgreen/blockchains2024/blob/main/Slides/Lecture0.pdf)
+* [Lecture recording](https://wse.zoom.us/rec/share/EyHyN_S_Zs22WupwkbDdckOonVQ1gstyu_yOZ9a0wbJq5e1_6byHQc5oN_wecPc.x7ANzUK8a0oRqtTX?startTime=1724689056000)
 
 8/28/2024: Crypto Background 
 * Reading: NBFMG Chapter 1
