@@ -7,7 +7,7 @@ Overview: This course will cover blockchains and their applications to cryptocur
 **Instructors:** Matthew Green
 * Email: mgreen at cs.jhu.edu
 
-**Time:** 12:00pm-1:15pm Monday and Wednesday
+**Time:** 12:00pm-1:15pm Monday and Wednesday, Hodson 210
 
 * Instructor Office Hours: TBD
 * TA Office Hours: 
