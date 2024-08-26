@@ -1,0 +1,90 @@
+Dates and topics are subject to change. Reading is assigned on the day specified, and will be discussed in the following class. 
+
+8/26/2024: Introduction 
+* Reading: NBFMG Chapter 0
+
+8/28/2024: Crypto Background 
+* Reading: NBFMG Chapter 1
+* Reading: [Shafi+Mihir's Notes (Chapter 8 and 10)](https://cseweb.ucsd.edu/~mihir/papers/gb.pdf)
+
+9/2/2024: Holiday, no class
+
+9/4/2024: Towards Bitcoin
+* Reading: NBFMG Chapter 1
+* Reading: [Shafi+Mihir's Notes (Chapter 8 and 10)](https://cseweb.ucsd.edu/~mihir/papers/gb.pdf)
+* Reading: [Merkle-Damgard Transformation](https://github.com/PratyushRT/blockchainsS21/blob/master/Papers/Merkle-Damgard.pdf)
+
+9/9/2024: Towards Bitcoin II
+* Reading: NBFMG Chapter 2
+* Reading: [PSL Impossibility](https://lamport.azurewebsites.net/pubs/reaching.pdf)
+* Reading: [Paxos](https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf)
+
+9/11/2024: Mechanics of Bitcoin I
+* Reading: NBFMG Chapter 2
+* Reading: [Bitcoin Whitepaper](https://bitcoin.org/bitcoin.pdf)
+* Reading: [Qureshi: Bitcoin P2P Network](https://nakamoto.com/bitcoins-p2p-network/)
+* (Optional) Reading: [Analysis of Bitcoin](https://eprint.iacr.org/2016/454)
+
+9/16/2024: Mechanics of Bitcoin II 
+* Reading: NBFMG Chapter 3
+* (Optional) Reading: [Pass-shelat: Micropayments](https://shelat.ccis.neu.edu/dl/micropay2.pdf)
+
+9/18/2024: Mining and Incentives
+* Reading: [Selfish-Mining Paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
+* Reading: [ASIC-Boost White Paper](https://arxiv.org/pdf/1604.00575.pdf)
+
+9/23/2024: Ethereum and Smart Contracts I
+* Reading: NBFMG Chapter 5,8
+
+9/25/2024: Ethereum and Smart Contracts II
+* Reading: NBFMG Chapter 8
+
+9/30/2024: Ethereum and Smart Contracts III (Solidity etc.)
+* (Optional) Reading: [Transaction Tracing in Ransomware Payments](https://arxiv.org/pdf/1804.04080.pdf)
+* (Optional) Reading: [TumbleBit](https://eprint.iacr.org/2016/575.pdf)
+* Reading: [Merkle Patricia Trie](https://ethereum.org/en/developers/docs/data-structures-and-encoding/patricia-merkle-trie/)
+
+10/2/2024: Smart Contracts contd. & DeFi 
+* [Jump/Oasis Exploit](https://www.blockworksresearch.com/research/we-do-a-little-counter-exploit)
+
+10/7/2024: DeFi applications
+* Reading: [More on Zero Knowledge](https://blog.cryptographyengineering.com/2014/11/27/zero-knowledge-proofs-illustrated-primer/)
+
+10/9/2024: Anonymity I
+
+10/14/2024: Anonymity II
+* Reading: [Anonymity and Concurrency](https://arxiv.org/pdf/1911.09148.pdf)
+
+10/16/2024: Anonymity III
+
+10/21/2024: Alternative Consensus I 
+* Reading: [Fast Byzantine Agreement](https://people.csail.mit.edu/silvio/Selected%20Scientific%20Papers/Distributed%20Computation/BYZANTYNE%20AGREEMENT%20MADE%20TRIVIAL.pdf)
+* Reading: [Algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
+* (Optional) Reading: [Ouroboros (first version)](https://eprint.iacr.org/2016/889.pdf)
+
+10/23/2024: Alternative Consensus II
+
+10/28/2024: Alternative Consensus III
+
+10/30/2024: Key Management and Threshold Cryptography
+
+11/4/2024: Midterm (in class)
+
+11/6/2024: Threshold Cryptography (II) and Oracle Networks
+* Reading: [Chainlink WhitePaper](https://link.smartcontract.com/whitepaper)
+
+11/11/2024: Rollups
+
+11/13/2024: TBD
+
+11/18/2024: TBD
+
+11/20/2024: Group Presentations - I
+
+11/25/2024: Thanksgiving break, no class
+
+11/27/2024: Thanksgiving break, no class
+
+12/2/2024: Group Presentations - II
+
+12/4/2024: Group Presentations - III
