@@ -11,12 +11,12 @@ insight.
 
 ## Deliverables
 
-* September 30th: [project proposal](#project-proposal) due
-* October 21st: [draft 1](#draft-1) due
-* November 13th: [draft 2](#draft-2) due
-* November 20th: [peer review](#peer-review) due (individual assignment)
+* September 30th: [project proposal](#project-proposal) due in Gradescope
+* October 21st: [draft 1](#draft-1) due in Gradescope
+* November 13th: [draft 2](#draft-2) due in Gradescope; submit anonymous version to [our HotCRP](https://jhu-blockchains2024.hotcrp.com)
+* November 20th: [peer review](#peer-review) due (individual assignment); submit to Gradescope and [our HotCRP](https://jhu-blockchains2024.hotcrp.com)
 * November 20th-December 4th: [presentations](#presentation) in class
-* December 4th: [final draft](#final-draft) due
+* December 4th: [final draft](#final-draft) due in Gradescope
 
 ## Project Proposal
 
