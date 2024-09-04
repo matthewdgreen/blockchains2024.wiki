@@ -11,19 +11,19 @@ Overview: This course will cover blockchains and their applications to cryptocur
 
 * Instructor Office Hours: TBD
 * TA Office Hours: 
-    * Brennon: TBD
+    * Brennon: 12pm-1pm Fridays (email me ahead of time to let him know you're coming) or by appointment
 * CA Office Hours: TBD
 * Grading: Project TBD
 
 **Teaching Assistant:** Brennon Brimhall
-* Email: bbrimha1 at jhu.edu
+* Email: brimhall at cs.jhu.edu
 
 **Course Assistant:** TBD
 * Email: TBD
 
 **Discussion Board:** [Piazza](https://piazza.com/class/m04rcy3qx082v5)
 
-**Homeworks and project submissions**: via Gradescope (Entry Code: **TBD**)
+**Homeworks and project submissions**: via Gradescope (Entry Code: NY268J)
 
 ## Texts
 
@@ -32,6 +32,6 @@ Some portions of the course will use [Bitcoin and Cryptocurrency Technologies](h
 ## Course Syllabus and Assignments
 
 * Course [[syllabus|Course-Syllabus]] page (includes reading and assignment due dates)
-* A list of [[project ideas]] (will be updated soon)
+* Course [[project |Project]]
 
 Assignments will appear here as they get released. 
