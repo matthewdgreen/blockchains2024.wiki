@@ -8,6 +8,8 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 8/28/2024: Crypto Background 
 * Reading: NBFMG Chapter 1
 * Reading: [Shafi+Mihir's Notes (Chapter 8 and 10)](https://cseweb.ucsd.edu/~mihir/papers/gb.pdf)
+* [Lecture slides](https://github.com/matthewdgreen/blockchains2024/blob/main/Slides/Lecture1.pdf)
+* [Lecture recording](https://youtu.be/FS0wrv77GYo)
 
 9/2/2024: Holiday, no class
 
