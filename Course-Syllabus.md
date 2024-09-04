@@ -20,6 +20,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: NBFMG Chapter 2
 * Reading: [PSL Impossibility](https://lamport.azurewebsites.net/pubs/reaching.pdf)
 * Reading: [Paxos](https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf)
+* Assignment 1a due
 
 9/11/2024: Mechanics of Bitcoin I
 * Reading: NBFMG Chapter 2
@@ -34,6 +35,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 9/18/2024: Mining and Incentives
 * Reading: [Selfish-Mining Paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
 * Reading: [ASIC-Boost White Paper](https://arxiv.org/pdf/1604.00575.pdf)
+* Assignment 1b due
 
 9/23/2024: Ethereum and Smart Contracts I
 * Reading: NBFMG Chapter 5,8
@@ -45,6 +47,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * (Optional) Reading: [Transaction Tracing in Ransomware Payments](https://arxiv.org/pdf/1804.04080.pdf)
 * (Optional) Reading: [TumbleBit](https://eprint.iacr.org/2016/575.pdf)
 * Reading: [Merkle Patricia Trie](https://ethereum.org/en/developers/docs/data-structures-and-encoding/patricia-merkle-trie/)
+* Project proposal due
 
 10/2/2024: Smart Contracts contd. & DeFi 
 * [Jump/Oasis Exploit](https://www.blockworksresearch.com/research/we-do-a-little-counter-exploit)
@@ -53,6 +56,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [More on Zero Knowledge](https://blog.cryptographyengineering.com/2014/11/27/zero-knowledge-proofs-illustrated-primer/)
 
 10/9/2024: Anonymity I
+* Assignment 2 due
 
 10/14/2024: Anonymity II
 * Reading: [Anonymity and Concurrency](https://arxiv.org/pdf/1911.09148.pdf)
@@ -63,12 +67,15 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Fast Byzantine Agreement](https://people.csail.mit.edu/silvio/Selected%20Scientific%20Papers/Distributed%20Computation/BYZANTYNE%20AGREEMENT%20MADE%20TRIVIAL.pdf)
 * Reading: [Algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
 * (Optional) Reading: [Ouroboros (first version)](https://eprint.iacr.org/2016/889.pdf)
+* Project draft 1 due
 
 10/23/2024: Alternative Consensus II
 
 10/28/2024: Alternative Consensus III
 
 10/30/2024: Key Management and Threshold Cryptography
+
+11/1/2024: TA review session (time and location forthcoming)
 
 11/4/2024: Midterm (in class)
 
@@ -78,10 +85,14 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 11/11/2024: Rollups
 
 11/13/2024: TBD
+* Project draft 2 due
+  * Submit to Gradescope as a group
+  * Submit anonymized paper to HotCRP for peer review
 
 11/18/2024: TBD
 
 11/20/2024: Group Presentations - I
+* Peer review due
 
 11/25/2024: Thanksgiving break, no class
 
@@ -90,3 +101,4 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 12/2/2024: Group Presentations - II
 
 12/4/2024: Group Presentations - III
+* Project final draft due
