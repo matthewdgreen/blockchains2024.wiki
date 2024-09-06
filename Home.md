@@ -7,20 +7,20 @@ Overview: This course will cover blockchains and their applications to cryptocur
 **Lectures:** 12:00pm-1:15pm Monday and Wednesday, Hodson 210
 
 **Instructors:**
-    * Matthew Green (mgreen at cs dot jhu dot edu)
-        * Office hour TBD
+* Matthew Green (mgreen at cs dot jhu dot edu)
+    * Office hour TBD
 
 **Teaching Assistant:**
-    * Brennon (brimhall at cs dot jhu dot edu)
-        * Office hour is 3pm-4pm Fridays (email him ahead of time to let him know you're coming) or by appointment
+* Brennon (brimhall at cs dot jhu dot edu)
+    * Office hour is 3pm-4pm Fridays (email him ahead of time to let him know you're coming) or by appointment
 
 **Course Assistants:**
-    * Adithya (vgadham1 at jhu dot edu):
-        * Office hour is 4pm-5pm Tuesdays
-    * Rahul (rchemit1 at jhu dot edu)
-        * Office hour is 1pm-2pm Fridays
-    * Zihao (zwang484 at jhu dot edu):
-        * Office hour is 3pm-5pm Wednesdays
+* Adithya (vgadham1 at jhu dot edu):
+    * Office hour is 4pm-5pm Tuesdays
+* Rahul (rchemit1 at jhu dot edu)
+    * Office hour is 1pm-2pm Fridays
+* Zihao (zwang484 at jhu dot edu):
+    * Office hour is 3pm-5pm Wednesdays
 
 **Discussion Board:** [Piazza](https://piazza.com/class/m04rcy3qx082v5)
 
