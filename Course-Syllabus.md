@@ -18,6 +18,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Shafi+Mihir's Notes (Chapter 8 and 10)](https://cseweb.ucsd.edu/~mihir/papers/gb.pdf)
 * Reading: [Merkle-Damgard Transformation](https://github.com/PratyushRT/blockchainsS21/blob/master/Papers/Merkle-Damgard.pdf)
 * [Lecture slides](https://github.com/matthewdgreen/blockchains2024/blob/main/Slides/Lecture2.pdf)
+* Note: due to a problem with Zoom, this lecture did not record
 
 9/9/2024: Towards Bitcoin II
 * Reading: NBFMG Chapter 2
