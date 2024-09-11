@@ -33,6 +33,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Qureshi: Bitcoin P2P Network](https://nakamoto.com/bitcoins-p2p-network/)
 * (Optional) Reading: [Analysis of Bitcoin](https://eprint.iacr.org/2016/454)
 * [Lecture slides](https://github.com/matthewdgreen/blockchains2024/blob/main/Slides/Lecture5.pdf)
+* [Lecture recording](https://wse.zoom.us/rec/share/0Gu87q0kotNhgW79mmcyMc3-ssNjDqbRGtzYR_VABHcA73MjBeMJXfbQEe9UMQxn.Iyia0FpMlhA8vZVp?startTime=1726070163000)
 
 9/16/2024: Mechanics of Bitcoin II 
 * Reading: NBFMG Chapter 3
