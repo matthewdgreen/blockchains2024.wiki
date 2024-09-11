@@ -24,12 +24,15 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [PSL Impossibility](https://lamport.azurewebsites.net/pubs/reaching.pdf)
 * Reading: [Paxos](https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf)
 * Assignment 1a due
+* [Lecture recording](https://wse.zoom.us/rec/share/kdTRzqg2YK0B_MHKqm5_rAeCVziEKiIV0XBni5gjXIP60dM-Gu3Al1XGXWNroRJi.gB85Q-L-lIZilVsO?startTime=1725897433000)
+* [Lecture slides](https://github.com/matthewdgreen/blockchains2024/blob/main/Slides/Lecture4.pdf)
 
 9/11/2024: Mechanics of Bitcoin I
 * Reading: NBFMG Chapter 2
 * Reading: [Bitcoin Whitepaper](https://bitcoin.org/bitcoin.pdf)
 * Reading: [Qureshi: Bitcoin P2P Network](https://nakamoto.com/bitcoins-p2p-network/)
 * (Optional) Reading: [Analysis of Bitcoin](https://eprint.iacr.org/2016/454)
+* [Lecture slides](https://github.com/matthewdgreen/blockchains2024/blob/main/Slides/Lecture5.pdf)
 
 9/16/2024: Mechanics of Bitcoin II 
 * Reading: NBFMG Chapter 3
