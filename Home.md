@@ -24,7 +24,7 @@ Overview: This course will cover blockchains and their applications to cryptocur
 
 **Discussion Board:** [Piazza](https://piazza.com/class/m04rcy3qx082v5)
 
-**Homeworks and project submissions**: via Gradescope (Entry Code: NY268J)
+**Homeworks and project submissions:** via Gradescope (Entry Code: NY268J)
 * Assignments and midterm (60%, 300 points)
     * Assignment 1a: 35 points
     * Assignment 1b: 65 points
@@ -35,7 +35,25 @@ Overview: This course will cover blockchains and their applications to cryptocur
     * Draft 1: 20 points
     * Draft 2: 20 points
     * Peer review: 40 points
-    * Fianl draft: 100 points 
+    * Final draft: 100 points
+
+**Pair Assignments:** For pair assignments, you may work with one partner or do
+the assignment individually. For the project you may work individually, with one
+partner, or with two partners (so group sizes are 1-3 students).
+
+Please note that if you chose to work with a partner/partners:
+
+* You and your partner(s) must work together to a reasonable degree
+* You are both responsible for ensuring that the work is completed
+
+If you feel that a partner is not making an adequate contribution on an
+assignment, you may finish and turn in the assignment assignment individually.
+You may not use your partner’s lack of contribution as an excuse for not
+completing an assignment.
+
+Also note that you are expected to make a significant contribution, and we
+reserve the right not to award credit for the assignment in cases where a
+student did not make a significant contribution.
 
 ## Texts
 
