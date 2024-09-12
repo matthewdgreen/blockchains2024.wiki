@@ -25,6 +25,17 @@ Overview: This course will cover blockchains and their applications to cryptocur
 **Discussion Board:** [Piazza](https://piazza.com/class/m04rcy3qx082v5)
 
 **Homeworks and project submissions**: via Gradescope (Entry Code: NY268J)
+* Assignments and midterm (60%, 300 points)
+    * Assignment 1a: 35 points
+    * Assignment 1b: 65 points
+    * Assignment 2: 100 points
+    * Midterm: 100 points
+* Project (40%, 200 points)
+    * Proposal: 20 points
+    * Draft 1: 20 points
+    * Draft 2: 20 points
+    * Peer review: 40 points
+    * Fianl draft: 100 points 
 
 ## Texts
 
