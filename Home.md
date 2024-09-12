@@ -37,14 +37,14 @@ Overview: This course will cover blockchains and their applications to cryptocur
     * Peer review: 40 points
     * Final draft: 100 points
 
-**Pair Assignments:** For pair assignments, you may work with one partner or do
-the assignment individually. For the project you may work individually, with one
-partner, or with two partners (so group sizes are 1-3 students).
+**Pair Assignments and Project:** For pair assignments, you may work with one
+partner or do the assignment individually. For the project you may work in a
+group of 1-3 students.
 
 Please note that if you chose to work with a partner/partners:
 
 * You and your partner(s) must work together to a reasonable degree
-* You are both responsible for ensuring that the work is completed
+* You are collectively responsible for ensuring that the work is completed
 
 If you feel that a partner is not making an adequate contribution on an
 assignment, you may finish and turn in the assignment assignment individually.
