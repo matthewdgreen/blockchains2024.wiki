@@ -45,10 +45,10 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 9/18/2024: Mining and Incentives
 * Reading: [Selfish-Mining Paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
 * Reading: [ASIC-Boost White Paper](https://arxiv.org/pdf/1604.00575.pdf)
-* Assignment 1b due
 
 9/23/2024: Ethereum and Smart Contracts I
 * Reading: NBFMG Chapter 5,8
+* Assignment 1b due
 
 9/25/2024: Ethereum and Smart Contracts II
 * Reading: NBFMG Chapter 8
