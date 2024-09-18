@@ -52,6 +52,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 9/25/2024: Ethereum and Smart Contracts II
 * Reading: NBFMG Chapter 8
+* Assignment 1b due
 
 9/30/2024: Ethereum and Smart Contracts III (Solidity etc.)
 * (Optional) Reading: [Transaction Tracing in Ransomware Payments](https://arxiv.org/pdf/1804.04080.pdf)
