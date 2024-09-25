@@ -42,9 +42,11 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * [Lecture slides](https://github.com/matthewdgreen/blockchains2024/blob/main/Slides/Lecture6.pdf)
 * [Lecture recording (bad video)](https://wse.zoom.us/rec/share/ThOKUWb7hOEZb64edgK7fYjhxToDO1D5A3XYO1VL1aR3luM3hcpjEViKp9jo7RB5.qT1RKLY-PUtIyXCA?startTime=1726502450000)
 
-9/18/2024: Mining and Incentives
+9/18/2024: Towards Ethereum
 * Reading: [Selfish-Mining Paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
 * Reading: [ASIC-Boost White Paper](https://arxiv.org/pdf/1604.00575.pdf)
+* [Lecture slides](https://github.com/matthewdgreen/blockchains2024/blob/main/Slides/Lecture7.pdf)
+* [Lecture recording](https://wse.zoom.us/rec/share/LFvjtqvrggD68tqSrbRLClJMCE8wuznYwH1P1skW-4xApgyoFH2AjbU0yWndTwKB.smAHP81XovH7cGd-?startTime=1727107206000)
 
 9/23/2024: Ethereum and Smart Contracts I
 * Reading: NBFMG Chapter 5,8
