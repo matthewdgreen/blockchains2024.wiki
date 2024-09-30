@@ -69,22 +69,22 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [More on Zero Knowledge](https://blog.cryptographyengineering.com/2014/11/27/zero-knowledge-proofs-illustrated-primer/)
 
 10/9/2024: Anonymity I
-* Assignment 2 due
 
 10/14/2024: Anonymity II
 * Reading: [Anonymity and Concurrency](https://arxiv.org/pdf/1911.09148.pdf)
 
 10/16/2024: Anonymity III
+* Assignment 2 due
 
 10/21/2024: Alternative Consensus I 
 * Reading: [Fast Byzantine Agreement](https://people.csail.mit.edu/silvio/Selected%20Scientific%20Papers/Distributed%20Computation/BYZANTYNE%20AGREEMENT%20MADE%20TRIVIAL.pdf)
 * Reading: [Algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
 * (Optional) Reading: [Ouroboros (first version)](https://eprint.iacr.org/2016/889.pdf)
-* Project draft 1 due
 
 10/23/2024: Alternative Consensus II
 
 10/28/2024: Alternative Consensus III
+* Project draft 1 due
 
 10/30/2024: Key Management and Threshold Cryptography
 
