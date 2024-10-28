@@ -51,9 +51,13 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 9/23/2024: Ethereum and Smart Contracts I
 * Reading: NBFMG Chapter 5,8
 * Assignment 1b due
+* [Lecture slides](https://github.com/matthewdgreen/blockchains2024/blob/main/Slides/Lecture7.pdf)
+* [Lecture recording](https://wse.zoom.us/rec/share/LFvjtqvrggD68tqSrbRLClJMCE8wuznYwH1P1skW-4xApgyoFH2AjbU0yWndTwKB.smAHP81XovH7cGd-?startTime=1727107206000)
 
 9/25/2024: Ethereum and Smart Contracts II
 * Reading: NBFMG Chapter 8
+* [Lecture slides](https://github.com/matthewdgreen/blockchains2024/blob/main/Slides/Lecture8.pdf)
+* [Lecture recording](https://wse.zoom.us/rec/share/k5zJWzafPXW1FcgjYSk90M7L3kMOIe3bt_FB_SIf8rpshCTe9qPszIdr3w470JEo.dRLKgZ8U-ro_kQf1?startTime=1727280202000)
 * Assignment 1b due
 
 9/30/2024: Ethereum and Smart Contracts III (Solidity etc.)
@@ -61,29 +65,42 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * (Optional) Reading: [TumbleBit](https://eprint.iacr.org/2016/575.pdf)
 * Reading: [Merkle Patricia Trie](https://ethereum.org/en/developers/docs/data-structures-and-encoding/patricia-merkle-trie/)
 * Project proposal due
+* [Lecture slides](https://github.com/matthewdgreen/blockchains2024/blob/main/Slides/Lecture9.pdf)
+* [Lecture recording](https://wse.zoom.us/rec/share/dv-JuH0-IRWBMgcmq7rYkJbPSf-4TqU90YMTKQMSoWvj1kpayuAg82F4uozq0yWm.pjQUT1zI9zMAtrIM?startTime=1727713770000)
 
 10/2/2024: Smart Contracts contd. & DeFi 
 * [Jump/Oasis Exploit](https://www.blockworksresearch.com/research/we-do-a-little-counter-exploit)
+* [Lecture slides](https://github.com/matthewdgreen/blockchains2024/blob/main/Slides/Lecture10.pdf)
+* [Lecture recording](https://wse.zoom.us/rec/share/VNvNFzGIuJ5l9R-ESa_lid9wJxAM5a1U9t68gSI5ArTObJXHVLPXn7jyLKKSEQU7.kS4ovBn9MmCbZ7WN?startTime=1727885103000)
 
 10/7/2024: DeFi applications
 * Reading: [More on Zero Knowledge](https://blog.cryptographyengineering.com/2014/11/27/zero-knowledge-proofs-illustrated-primer/)
+* [Lecture slides](https://github.com/matthewdgreen/blockchains2024/blob/main/Slides/Lecture11.pdf)
+* [Lecture recording](https://wse.zoom.us/rec/share/UmeFDazC22UWkF_-FuRDxbTDLZf4ZJgIr_YTGSrmw5xohl6eFXPVfBYkIS3kHRyH.lXEhXGU5QDv4PsUt?startTime=1728316622000)
 
-10/9/2024: Anonymity I
+10/9/2024: No lecture (projects day)
 
-10/14/2024: Anonymity II
+10/14/2024: Finishing DeFi / Anonymity I
+* [Lecture slides](https://github.com/matthewdgreen/blockchains2024/blob/main/Slides/Lecture12.pdf)
 * Reading: [Anonymity and Concurrency](https://arxiv.org/pdf/1911.09148.pdf)
 
-10/16/2024: Anonymity III
+10/16/2024: Anonymity II
 * Assignment 2 due
+* [Lecture slides](https://github.com/matthewdgreen/blockchains2024/blob/main/Slides/Lecture13.pdf)
+* [Lecture recording](https://wse.zoom.us/rec/share/Ly-JfaBV_A_IUmjNRw_rLJ4lwsRl9oetVYycgA37PBy8mC1R6eCNuxkVd2Xmp62x.HMMmJYcKBBiF6jlD?startTime=1729094481000)
 
-10/21/2024: Alternative Consensus I 
+10/21/2024: Anonymity and Privacy Cont'd
 * Reading: [Fast Byzantine Agreement](https://people.csail.mit.edu/silvio/Selected%20Scientific%20Papers/Distributed%20Computation/BYZANTYNE%20AGREEMENT%20MADE%20TRIVIAL.pdf)
 * Reading: [Algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
 * (Optional) Reading: [Ouroboros (first version)](https://eprint.iacr.org/2016/889.pdf)
+* No lecture slides today (board)
+* [Lecture recording](https://wse.zoom.us/rec/share/-bDXUcXz4VLl04QRednRiUDrukG7piWD23iEC4Zrgv2yKowfUXOFQ5mHJwjH8I7H.riRjrpPMeytppzYu?startTime=1729526515000)
 
-10/23/2024: Alternative Consensus II
+10/23/2024: Anonymity and Privacy Cont'd
+* No lecture slides today (board)
+* [Lecture recording](https://wse.zoom.us/rec/share/RPza7AItokLUpXJnbAhGOkfqTaFs98EuoPn1Sjcd7kodzF7JtBgx4kLvONPNa5cZ.j2MNgDKzORHLk4ba?startTime=1729699356000)
 
-10/28/2024: Alternative Consensus III
+10/28/2024: ZK proofs / scaling + Alternative Consensus I
 * Project draft 1 due
 
 10/30/2024: Key Management and Threshold Cryptography
