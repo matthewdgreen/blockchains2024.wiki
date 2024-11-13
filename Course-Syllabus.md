@@ -115,6 +115,8 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 11/11/2024: Rollups
 
 11/13/2024: TBD
+
+11/15/2024: no class
 * Project draft 2 due
   * Submit to Gradescope as a group
   * Submit anonymized paper to HotCRP for peer review
