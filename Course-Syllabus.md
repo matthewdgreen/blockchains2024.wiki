@@ -124,7 +124,9 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 11/18/2024: TBD
 
 11/20/2024: Group Presentations - I
-* Peer review due
+
+11/22/2024: no class
+* Peer review due (submit in HotCRP)
 
 11/25/2024: Thanksgiving break, no class
 
